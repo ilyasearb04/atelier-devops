@@ -5,7 +5,8 @@ const test = require("node:test");
           assert.strictEqual(moyenne([10, 12, 14]), 12); }); 
        test("moyenne d'une liste vide = 0", () => {  
           assert.strictEqual(moyenne([]), 0); }); 
-         test("mentions", () => {  
+         test("mentions", () => {
+            assert.strictEqual(mention(18.5), "Excellent");  
            assert.strictEqual(mention(16.5), "Très bien");  
            assert.strictEqual(mention(12), "Assez bien");   
            assert.strictEqual(mention(9.99), "Non validé"); }); 
